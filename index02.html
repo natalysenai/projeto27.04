@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <title>App Bebê</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="sobre">
+        <h2>Sobre o App</h2>
+      </div>
+
+      <h2>Rotina do Bebê</h2>
+
+      <select id="tipo">
+        <option value="Mamou">🍼 Mamou</option>
+        <option value="Dormiu">😴 Dormiu</option>
+        <option value="Chorou">😢 Chorou</option>
+        <option value="Medicamento">💊 Medicamento</option>
+      </select>
+
+      <input type="text" id="atividade" placeholder="Descreva a atividade" />
+      <button onclick="salvar()">Salvar</button>
+
+      <ul id="lista"></ul>
+
+      <button class="logout" onclick="logout()">Sair</button>
+    </div>
+
+   <script src="app.js"></script>
+  </body>
+</html>
