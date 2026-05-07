@@ -1,6 +1,5 @@
 const lista = document.getElementById("lista");
 
-// carregar ao abrir a página
 window.onload = function () {
   mostrarLista();
 };
@@ -14,19 +13,14 @@ function salvar() {
     return;
   }
 
-  // pegar dados salvos ou criar lista vazia
   let dados = JSON.parse(localStorage.getItem("atividades")) || [];
 
-  // adicionar novo item
   dados.push(tipo + " - " + atividade);
 
-  // salvar no localStorage
   localStorage.setItem("atividades", JSON.stringify(dados));
 
-  // limpar input
   document.getElementById("atividade").value = "";
 
-  // atualizar lista na tela
   mostrarLista();
 }
 
